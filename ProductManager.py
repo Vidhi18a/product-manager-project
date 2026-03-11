@@ -6,3 +6,7 @@ class ProductManager:
 
     def displayProduct(self):
         print(self.name, self.price)
+
+    # This method calculates the discount price
+    def calculateDiscount(self, discount):
+        return self.price - (self.price * discount / 100)
